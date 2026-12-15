@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "13.0"
+  version: "13.0.1"
 
 package:
   name: wcmatch
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/wcmatch/wcmatch-${{ version }}.tar.gz
-  sha256: ca57423a80aed39b7fb7f8b5def379df1eeab7b7a9c413e34f5a45c8a119e70c
+  sha256: 66f772f5cc9d493c0444bd347cfae85dc4254742a45823d65e29f9c1ee201cf7
 
 build:
   number: 0
